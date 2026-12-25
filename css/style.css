@@ -1,0 +1,161 @@
+/* ---------- Box Model: width includes padding + border ---------- */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+/* ---------- Base: set once on body, children inherit (Cascade) ---------- */
+body {
+  margin: 0;
+  background-color: #f5e7ce;
+  color: #452a23;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 18px;
+  line-height: 1.6;
+}
+
+/* ---------- Centering: block + max-width + auto side margins ---------- */
+.container {
+  max-width: 720px;
+  margin: 0 auto;
+  padding: 24px 16px 48px;
+}
+
+/* ---------- Festive header ---------- */
+.site-header {
+  background-color: #a51c26;
+  text-align: center;
+  padding: 17px 23px;
+  border-bottom: 4px solid #d7ad55;
+}
+/* Your new rule */
+
+.site-header h1 {
+  color: #d7ad55;
+  font-size: 22px;
+  font-size: 42px;
+  margin: 8px 0;
+}
+
+/*Festival label*/
+.festival-label {
+  color: #fffaf0;
+  letter-spacing: 4px;
+  margin: 0;
+}
+
+/*Site subtitle*/
+.site-subtitle {
+  color: #f5e7ce;
+  font-size: 16px;
+  margin: 0;
+}
+
+/* ---------- Headings ---------- */
+h1,
+h2 {
+  font-family: Georgia, "Times New Roman", serif;
+  color: #a51c26;
+  line-height: 1.2;
+}
+
+h1 {
+  font-size: 36px;
+  margin: 16px 0 8px;
+}
+
+h2 {
+  font-size: 24px;
+  margin-top: 40px;
+  padding-bottom: 6px;
+  border-bottom: 2px solid #e8d5c4;
+}
+
+/* Override the browser's default link color */
+a {
+  color: #a51c26;
+}
+
+/* ---------- Recipe image: inline -> block ---------- */
+.recipe-img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  border-radius: 12px;
+  margin: 24px 0;
+}
+
+/* ---------- Home link: inline -> inline-block ---------- */
+.home-link {
+  display: inline-block;
+  padding: 6px 14px;
+  border: 2px solid #9b2c1f;
+  border-radius: 999px;
+  font-family: Verdana, Arial, sans-serif;
+  font-size: 15px;
+  text-decoration: none;
+}
+
+.home-link:hover {
+  background-color: #9b2c1f;
+  color: #fff;
+}
+
+/* ---------- Ingredients card ---------- */
+.ingredients {
+  background-color: #fff;
+  border: 1px solid #e8d5c4;
+  border-radius: 8px;
+  padding: 16px 16px 16px 40px;
+}
+
+.ingredients li {
+  margin-bottom: 4px;
+}
+
+/* ---------- Steps ---------- */
+.steps {
+  padding-left: 24px;
+}
+
+.steps li {
+  margin-bottom: 20px;
+}
+
+.steps strong {
+  font-family: Verdana, Arial, sans-serif;
+  color: #9b2c1f;
+}
+
+.steps p {
+  margin: 4px 0 0;
+}
+
+/* ---------- Index page list ---------- */
+.recipe-list {
+  list-style: none;
+  padding: 0;
+}
+
+.recipe-list li {
+  margin-bottom: 12px;
+}
+
+/* display: block makes the whole card clickable */
+.recipe-list a {
+  display: block;
+  padding: 17px 22px;
+  background-color: #fffaf0;
+  border: 2px solid #d7ad55;
+  border-radius: 21px;
+  font-size: 20px;
+  text-decoration: none;
+}
+
+.recipe-list a:hover {
+  background-color: #a51c26;
+  color: #fffaf0;
+  border-color: #a51c26;
+}
